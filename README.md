@@ -4,7 +4,7 @@ This project implements a Machine Learning solution for Predictive Maintenance i
 
 
 
-## 🚀 Key Features
+##  Main Features
 * **Advanced Gradient Boosting:** Implemented `XGBClassifier` optimized with `logloss` for high-precision hazard classification.
 * **Robust Feature Engineering:** Prevented data leakage by dropping secondary breakdown indicators (`TWF`, `HDF`, `PWF`, `OSF`, `RNF`) to evaluate the model's true predictive power on core sensor metrics.
 * **Regex-based Data Sanitization:** Automated feature name cleaning using Regular Expressions (RegEx) to handle raw industrial dataset encodings smoothly.
