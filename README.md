@@ -1,0 +1,2 @@
+# Predictive-Maintenance-for-Industrial-Equipment-using-XGBoost
+This project implements a Machine Learning solution for Predictive Maintenance in industrial manufacturing. Utilizing high-performance gradient boosting via **XGBoost**, the model predicts potential machine failures based on real-time sensor data (such as temperature, rotational speed, and torque), achieving an outstanding accuracy of 98.80%
